@@ -3,6 +3,17 @@ import "./styles/About.css";
 const About = () => {
   return (
     <div className="about-section" id="about">
+      <div className="about-photo-col">
+        <div className="about-photo-glow" aria-hidden="true"></div>
+        <div className="about-photo-frame">
+          <img
+            src="/images/profile.webp"
+            alt="Dipti Gupta"
+            className="about-photo-img"
+          />
+          <div className="about-photo-vignette" aria-hidden="true"></div>
+        </div>
+      </div>
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">

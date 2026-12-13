@@ -14,6 +14,17 @@ const Landing = ({ children }: PropsWithChildren) => {
               <span>GUPTA</span>
             </h1>
           </div>
+          <div className="landing-portrait-wrap">
+            <div className="landing-portrait-glow" aria-hidden="true"></div>
+            <div className="landing-portrait-frame">
+              <img
+                src="/images/profile.webp"
+                alt="Dipti Gupta portrait"
+                className="landing-portrait-img"
+              />
+              <div className="landing-portrait-vignette" aria-hidden="true"></div>
+            </div>
+          </div>
           <div className="landing-info">
             <h3>IT Engineering Student</h3>
             <h2 className="landing-info-h2">
