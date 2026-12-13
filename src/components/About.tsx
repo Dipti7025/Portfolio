@@ -7,7 +7,7 @@ const About = () => {
         <div className="about-photo-glow" aria-hidden="true"></div>
         <div className="about-photo-frame">
           <img
-            src="/images/profile.webp"
+            src="/images/about-profile.jpg"
             alt="Dipti Gupta"
             className="about-photo-img"
           />
